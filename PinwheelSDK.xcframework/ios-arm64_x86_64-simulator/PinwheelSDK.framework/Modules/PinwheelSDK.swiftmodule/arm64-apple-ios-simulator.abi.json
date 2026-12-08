@@ -15322,6 +15322,203 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "AppClipSessionInit",
+        "printedName": "AppClipSessionInit",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "platform",
+            "printedName": "platform",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PinwheelSDK.AppClipSessionInit.Type) -> (Swift.String) -> PinwheelSDK.AppClipSessionInit",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> PinwheelSDK.AppClipSessionInit",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AppClipSessionInit",
+                        "printedName": "PinwheelSDK.AppClipSessionInit",
+                        "usr": "s:11PinwheelSDK18AppClipSessionInitO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(platformId: Swift.String)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PinwheelSDK.AppClipSessionInit.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AppClipSessionInit",
+                        "printedName": "PinwheelSDK.AppClipSessionInit",
+                        "usr": "s:11PinwheelSDK18AppClipSessionInitO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11PinwheelSDK18AppClipSessionInitO8platformyACSS_tcACmF",
+            "mangledName": "$s11PinwheelSDK18AppClipSessionInitO8platformyACSS_tcACmF",
+            "moduleName": "PinwheelSDK",
+            "spi_group_names": [
+              "SafeLink"
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "employer",
+            "printedName": "employer",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(PinwheelSDK.AppClipSessionInit.Type) -> (Swift.String) -> PinwheelSDK.AppClipSessionInit",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(Swift.String) -> PinwheelSDK.AppClipSessionInit",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AppClipSessionInit",
+                        "printedName": "PinwheelSDK.AppClipSessionInit",
+                        "usr": "s:11PinwheelSDK18AppClipSessionInitO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Tuple",
+                        "printedName": "(employerId: Swift.String)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "PinwheelSDK.AppClipSessionInit.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AppClipSessionInit",
+                        "printedName": "PinwheelSDK.AppClipSessionInit",
+                        "usr": "s:11PinwheelSDK18AppClipSessionInitO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:11PinwheelSDK18AppClipSessionInitO8employeryACSS_tcACmF",
+            "mangledName": "$s11PinwheelSDK18AppClipSessionInitO8employeryACSS_tcACmF",
+            "moduleName": "PinwheelSDK",
+            "spi_group_names": [
+              "SafeLink"
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AppClipSessionInit",
+                "printedName": "PinwheelSDK.AppClipSessionInit",
+                "usr": "s:11PinwheelSDK18AppClipSessionInitO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "AppClipSessionInit",
+                "printedName": "PinwheelSDK.AppClipSessionInit",
+                "usr": "s:11PinwheelSDK18AppClipSessionInitO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:11PinwheelSDK18AppClipSessionInitO2eeoiySbAC_ACtFZ",
+            "mangledName": "$s11PinwheelSDK18AppClipSessionInitO2eeoiySbAC_ACtFZ",
+            "moduleName": "PinwheelSDK",
+            "static": true,
+            "implicit": true,
+            "spi_group_names": [
+              "SafeLink"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:11PinwheelSDK18AppClipSessionInitO",
+        "mangledName": "$s11PinwheelSDK18AppClipSessionInitO",
+        "moduleName": "PinwheelSDK",
+        "declAttributes": [
+          "AccessControl",
+          "SPIAccessControl",
+          "RawDocComment"
+        ],
+        "spi_group_names": [
+          "SafeLink"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "PinwheelConfig",
         "printedName": "PinwheelConfig",
         "children": [
@@ -15667,6 +15864,130 @@
                 "mangledName": "$s11PinwheelSDK0A6ConfigV15useSecureOriginSbvM",
                 "moduleName": "PinwheelSDK",
                 "implicit": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "appClipSessionInit",
+            "printedName": "appClipSessionInit",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "PinwheelSDK.AppClipSessionInit?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "AppClipSessionInit",
+                    "printedName": "PinwheelSDK.AppClipSessionInit",
+                    "usr": "s:11PinwheelSDK18AppClipSessionInitO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:11PinwheelSDK0A6ConfigV18appClipSessionInitAA03AppefG0OSgvp",
+            "mangledName": "$s11PinwheelSDK0A6ConfigV18appClipSessionInitAA03AppefG0OSgvp",
+            "moduleName": "PinwheelSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl",
+              "SPIAccessControl",
+              "RawDocComment"
+            ],
+            "spi_group_names": [
+              "SafeLink"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PinwheelSDK.AppClipSessionInit?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AppClipSessionInit",
+                        "printedName": "PinwheelSDK.AppClipSessionInit",
+                        "usr": "s:11PinwheelSDK18AppClipSessionInitO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11PinwheelSDK0A6ConfigV18appClipSessionInitAA03AppefG0OSgvg",
+                "mangledName": "$s11PinwheelSDK0A6ConfigV18appClipSessionInitAA03AppefG0OSgvg",
+                "moduleName": "PinwheelSDK",
+                "implicit": true,
+                "spi_group_names": [
+                  "SafeLink"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "PinwheelSDK.AppClipSessionInit?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "AppClipSessionInit",
+                        "printedName": "PinwheelSDK.AppClipSessionInit",
+                        "usr": "s:11PinwheelSDK18AppClipSessionInitO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11PinwheelSDK0A6ConfigV18appClipSessionInitAA03AppefG0OSgvs",
+                "mangledName": "$s11PinwheelSDK0A6ConfigV18appClipSessionInitAA03AppefG0OSgvs",
+                "moduleName": "PinwheelSDK",
+                "implicit": true,
+                "spi_group_names": [
+                  "SafeLink"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:11PinwheelSDK0A6ConfigV18appClipSessionInitAA03AppefG0OSgvM",
+                "mangledName": "$s11PinwheelSDK0A6ConfigV18appClipSessionInitAA03AppefG0OSgvM",
+                "moduleName": "PinwheelSDK",
+                "implicit": true,
+                "spi_group_names": [
+                  "SafeLink"
+                ],
                 "accessorKind": "_modify"
               }
             ]
@@ -16835,7 +17156,7 @@
       "kind": "StringLiteral",
       "offset": 40,
       "length": 7,
-      "value": "\"4.1.0\""
+      "value": "\"4.1.1\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/Sources\/PinwheelSDK\/Classes\/Events\/PinwheelEventType.swift",
@@ -17113,56 +17434,56 @@
     {
       "filePath": "\/Users\/distiller\/project\/Sources\/PinwheelSDK\/Classes\/Pinwheel.swift",
       "kind": "StringLiteral",
-      "offset": 8456,
+      "offset": 9329,
       "length": 5,
       "value": "\"ios\""
     },
     {
       "filePath": "\/Users\/distiller\/project\/Sources\/PinwheelSDK\/Classes\/Pinwheel.swift",
       "kind": "BooleanLiteral",
-      "offset": 8623,
+      "offset": 9496,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/Sources\/PinwheelSDK\/Classes\/Pinwheel.swift",
       "kind": "BooleanLiteral",
-      "offset": 10448,
+      "offset": 11508,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/Sources\/PinwheelSDK\/Classes\/Pinwheel.swift",
       "kind": "BooleanLiteral",
-      "offset": 10490,
+      "offset": 11550,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/Sources\/PinwheelSDK\/Classes\/Pinwheel.swift",
       "kind": "BooleanLiteral",
-      "offset": 10545,
+      "offset": 11605,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/Sources\/PinwheelSDK\/Classes\/Pinwheel.swift",
       "kind": "BooleanLiteral",
-      "offset": 12688,
+      "offset": 13748,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/Sources\/PinwheelSDK\/Classes\/Pinwheel.swift",
       "kind": "BooleanLiteral",
-      "offset": 12730,
+      "offset": 13790,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/distiller\/project\/Sources\/PinwheelSDK\/Classes\/Pinwheel.swift",
       "kind": "BooleanLiteral",
-      "offset": 12785,
+      "offset": 13845,
       "length": 5,
       "value": "false"
     },

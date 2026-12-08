@@ -417,12 +417,18 @@ extension PinwheelSDK.PinwheelEnvironment {
     get
   }
 }
+@_spi(SafeLink) public enum AppClipSessionInit : Swift.Equatable {
+  @_spi(SafeLink) case platform(platformId: Swift.String)
+  @_spi(SafeLink) case employer(employerId: Swift.String)
+  @_spi(SafeLink) public static func == (a: PinwheelSDK.AppClipSessionInit, b: PinwheelSDK.AppClipSessionInit) -> Swift.Bool
+}
 public struct PinwheelConfig {
   public var sdk: Swift.String
   public var version: Swift.String
   public let mode: PinwheelSDK.PinwheelMode
   public let environment: PinwheelSDK.PinwheelEnvironment
   public var useSecureOrigin: Swift.Bool
+  @_spi(SafeLink) public var appClipSessionInit: PinwheelSDK.AppClipSessionInit?
   public var linkURL: Swift.String {
     get
   }
