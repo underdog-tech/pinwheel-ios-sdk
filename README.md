@@ -8,23 +8,13 @@ The Pinwheel iOS SDK's main interface is a `UIViewController` that you can integ
 
 ### Installation
 
-The Pinwheel iOS SDK is available via [Swift Package Manager](https://swift.org/package-manager/) and [CocoaPods](https://cocoapods.org/).
+The Pinwheel iOS SDK is distributed via [Swift Package Manager](https://swift.org/package-manager/).
 
 #### Swift Package Manager
 Add `https://github.com/underdog-tech/pinwheel-ios-sdk` as a package dependency.
 
-#### CocoaPods
-To install the SDK with CocoaPods, add `PinwheelSDK` as one of your target dependencies in your Podfile:
-
-```ruby
-use_frameworks!
-
-target 'MyApp' do
-    pod 'PinwheelSDK'
-end
-```
-
-Please be sure to run `pod update` and use `pod install --repo-update` to ensure you have the most recent version of the SDK installed.
+#### CocoaPods (Sunset)
+[CocoaPods trunk became read-only on December 2, 2026](https://blog.cocoapods.org/CocoaPods-Specs-Repo/). Version `4.1.0` is the last release published to CocoaPods trunk; existing installs continue to work, and Pinwheel iOS SDK `5.0+` ships exclusively via Swift Package Manager. Please migrate to Swift Package Manager to receive future releases.
 
 ### Configuration
 Some platform integrations may require camera access for verification purposes. Ensure that the `NSCameraUsageDescription` key is included in your `Info.plist`:
