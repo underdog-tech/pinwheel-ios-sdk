@@ -2,8 +2,8 @@ version: 2.1
 
 jobs:
   noop:
-    macos:
-      xcode: 15.0.0
+    docker:
+      - image: cimg/base:stable
     steps:
       - checkout
 
